@@ -1,0 +1,7 @@
+0s
+Stop and remove container: 638d1fc2d7444aceb0ab2e96c6e26371_python314_c78766
+/usr/bin/docker rm --force null 045c0f15178732e5e946d96da1af498fe0c983bc1d5f33c6b88436512a0bcfca
+Null 045c0f15178732e5e946d96da1af498fe0c983bc1d5f33c6b88436512a0bcfca
+Remove container network: null github_network_3d6004002acf4a63a8f2b70ca5cd71f9
+/usr/bin/docker network rm github_network_3d6004002acf4a63a8f2b70ca5cd71f9 null
+github_network_3d6004002acf4a63a8f2b70ca5cd71f9 null
